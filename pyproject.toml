@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tennis_court_booker"
+version = "0.1.0"
+description = "Automated tennis court booking tool for HBS"
+readme = "README.md"
+requires-python = ">=3.6"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.25.0",
+]
+
+# Scripts are currently standalone and not designed as entry points
+# If you restructure the code later, you can uncomment these:
+# [project.scripts]
+# tennis_court_booker = "tennis_court_booker.tennis_court_booker:main"
+# automated_booking = "tennis_court_booker.automated_booking:main"
+# extract_cookies = "tennis_court_booker.extract_cookies:main"
+
+[tool.setuptools]
+py-modules = []
